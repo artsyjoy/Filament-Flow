@@ -1,0 +1,5 @@
+{
+  "name": "FilamentFlow - 3D Print Tracker",
+  "description": "A sophisticated dashboard to track 3D printing filament usage, manage rolls, and estimate print weights using AI.",
+  "requestFramePermissions": []
+}
